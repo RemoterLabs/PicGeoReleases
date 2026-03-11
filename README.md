@@ -28,4 +28,4 @@ MIT License - see https://github.com/RemoterLabs/PicGeo/blob/main/LICENSE
 ## Support
 
 For issues, feature requests, or contributions, please visit:
-https://github.com/RemoterLabs/PicGeo/issues
+https://github.com/RemoterLabs/PicGeoReleases/issues
