@@ -1,5 +1,9 @@
 # PicGeo
 
+<p align="center">
+  <img src="icon.png" width="128" height="128" alt="PicGeo Icon">
+</p>
+
 A cross-platform desktop app to geotag RAW photos by matching photo timestamps with GPX track data. Perfect for photographers who want to add location data to their photos after a shoot.
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
